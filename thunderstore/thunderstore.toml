@@ -2,11 +2,11 @@
 schemaVersion = "0.0.1"
 
 [package]
-namespace = "yournamespace"
-name = "YourModName"
+namespace = "Ixrec"
+name = "UnboundedCatnap"
 versionNumber = "0.1.0"
-description = "your mod description"
-websiteUrl = "link to the git repo"
+description = "A Nine Sols mod that lets you pause Yi's sit-and-smoke cutscene on the FSP bench."
+websiteUrl = "https://github.com/Ixrec/NineSolsUnboundedCatnap"
 containsNsfwContent = false
 
 [package.dependencies]

@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 
-namespace ExampleMod;
+namespace UnboundedCatnap;
 
 [HarmonyPatch]
 public class Patches {

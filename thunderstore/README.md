@@ -1,4 +1,6 @@
-# Nine Sols Example Mod
+# Nine Sols Unbounded Catnap
 
-Write a description of your mod here, it will be displayed on thunderstore.
-Remember to update the icon.png to something representing your mod.
+A Nine Sols mod that lets you pause Yi's sit-and-smoke cutscene on the FSP bench.
+
+This is just a glorified cutscene pause mod limited to one very specific cutscene.
+It does have an F1 setting to change the keybind for pausing and resuming (default Ctrl+P), but that's all.
